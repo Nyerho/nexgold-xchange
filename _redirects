@@ -1,0 +1,4 @@
+# Cloudflare Pages serves matching .html files at clean URLs (for example, /auth).
+# Preserve Firebase Hosting's convenience routes for the login/register tabs.
+/login /auth?tab=login 302
+/register /auth?tab=register 302

@@ -29,6 +29,7 @@ yarn-error.log*
 # Firebase CLI
 .firebase/
 .firebaserc.bak
+.wrangler/
 
 # OS
 .DS_Store
